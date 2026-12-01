@@ -9,6 +9,8 @@ public class DataTypes {
 		String name="Veena";
 		float c=20;
 		double d=20000l;
+		char m='m';
+		//char n="n"; /* hjkloidfghjkl*/
 		
 		System.out.println(a);
 		System.out.println(b);
