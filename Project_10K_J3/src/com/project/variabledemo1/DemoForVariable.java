@@ -10,7 +10,9 @@ public class DemoForVariable {
 		
 		int price=100;// frist initialzation
 		
-		price=150;//second init
+		price=150;//second init, reassigning 
+		
+		double price1;
 		
 		
 		System.out.println("The age is"+" "+ price);
