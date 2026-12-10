@@ -31,7 +31,5 @@ public class Switchdemo1 {
 		    	System.out.println("Invallid day selection");
 		
 		}
-		
 	}
-
 }
